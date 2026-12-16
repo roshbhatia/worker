@@ -20,7 +20,7 @@ A timeout returns 75. A blocked run returns 76 with `--wait-blocked`. A missing 
 The viewer reads logs and the agent-state bus without starting panes or signaling producers.
 Pane status uses the [agent-signals](https://github.com/roshbhatia/agent-signals) schema.
 Status is optional: ordinary shell commands still return their recorded exit codes without an agent hook.
-Orc owns orchestration. This command owns only its worker pane, run records, and logs.
+Worker manages the pane, run record, and logs for each command it starts.
 Existing XDG paths and `SYSINIT_WORKER_SESSION` remain compatible with sysinit.
 
 ```sh
